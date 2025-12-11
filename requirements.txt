@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+websockets
+aiohttp
+pandas
+numpy
